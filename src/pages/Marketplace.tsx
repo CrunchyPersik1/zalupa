@@ -28,8 +28,8 @@ const Marketplace = () => {
       <h1 className="text-4xl font-bold mb-8 text-center text-primary dark:text-primary-foreground">Рынок питомцев Grow a Garden</h1>
       <Tabs defaultValue="sales" className="w-full max-w-4xl">
         <TabsList className="grid w-full grid-cols-2 bg-muted dark:bg-muted-foreground">
-          <TabsTrigger value="market" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">Рыночная цена</TabsTrigger>
-          <TabsTrigger value="sales" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">Рыночная цена в продажах</TabsTrigger>
+          <TabsTrigger value="market" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">Рыночная цена в продаже</TabsTrigger>
+          <TabsTrigger value="sales" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">Рыночная цена в покупке</TabsTrigger>
         </TabsList>
         <TabsContent value="market" className="mt-8 p-4 rounded-lg bg-card text-card-foreground shadow-md">
           <div className="text-center text-muted-foreground">
